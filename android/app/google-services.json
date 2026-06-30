@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765037962641",
+    "project_id": "toko-vape-1857d",
+    "storage_bucket": "toko-vape-1857d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765037962641:android:c82b8551d226b54f092630",
+        "android_client_info": {
+          "package_name": "com.example.abistore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAak3By6LjbobIS8IETw6rsMgodYFN5L_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
